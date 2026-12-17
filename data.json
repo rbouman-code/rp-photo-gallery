@@ -11,8 +11,8 @@
         "src": "https://rbouman-code.github.io/rp-photo-gallery/images/image2.jpg",
         "preview": "https://rbouman-code.github.io/rp-photo-gallery/images/preview/image2.jpg",
         "description": {
-            "ru": "Луна Земли — вид из кокпита \"Фронтира\".\n17 мая 2330 г.\n\nОбратная сторона Луны. А этот маленький бледный шар слева и есть место, откуда мы все вышли.\n\nПережил свою первую настоящую стыковку на верфи Nova Galactic и вернулся с раритетным Дарвином и пластиковым Джаспером Криксом.",
-            "en": "Earth's Moon — view from the Frontier's cockpit.\nMay 17, 2330\n\nFar side of Luna. And that tiny pale orb on the left is where we all began.\n\nSurvived my first real docking at Nova Galactic and came back with a vintage Darwin and a plastic Jasper Kryx."
+            "ru": "Луна Земли — вид из кокпита \"Фронтира\".\n17 мая 2330 г.\n\nОбратная сторона Луны. А этот маленький бледный шар слева и есть место, откуда мы все вышли.\n\nПережил свою первую настоящую стыковку на верфи Nova Galactic — вернулся с раритетным Дарвином и пластиковым Джаспером Криксом.",
+            "en": "Earth's Moon — view from the Frontier's cockpit.\nMay 17, 2330\n\nFar side of Luna. And that tiny pale orb on the left is where we all began.\n\nSurvived my first real docking at Nova Galactic — came back with a vintage Darwin and a plastic Jasper Kryx."
         }
     },
     {
@@ -21,6 +21,14 @@
         "description": {
             "ru": "Земля, Лондон. \"Шард\".\n17 мая 2330 г.\n\nВпервые на Земле. Захотелось заглянуть сюда во время нашего первого вылета — всё равно было по пути. Сара согласилась. И даже не спросила: \"Зачем?\"\n\nПочему именно Лондон? На днях перечитывал \"Оливера Твиста\". Теперь от всего этого остались лишь песок, звёзды да жалобный стон старой арматуры, скрипящей на разреженном ветру.\n\nА вот уютный местный паб мы так и не нашли.",
             "en": "Earth, London. The Shard.\nMay 17, 2330\n\nMy first time on Earth. I wanted to swing by during our first flight — it was on the way. Sarah agreed. She didn't even ask, \"Why?\"\n\nWhy London? I was rereading Oliver Twist the other day. Now all that's left is sand, stars, and the mournful groan of old steel creaking in the thin wind.\n\nStill haven't found that cozy local pub, though."
+        }
+    },
+    {
+        "src": "https://rbouman-code.github.io/rp-photo-gallery/images/image4.jpg",
+        "preview": "https://rbouman-code.github.io/rp-photo-gallery/images/preview/image4.jpg",
+        "description": {
+            "ru": "\"Око\", орбитальная станция. Где-то над Джемисоном.\n19 мая 2330 г.\n\nОбитель Владимира. Бывший пират, променявший разбойничью жизнь на телескоп и скамью для жима. Живёт тут один, \"просеивая море света\" и вслушиваясь в шёпот артефактов.\n\nТишина. Работа. Думаю, ему так даже больше нравится.",
+            "en": "The Eye, orbital station. Somewhere over Jemison.\nMay 19, 2330\n\nVladimir’s place. A retired pirate who traded a life of raiding for a telescope and a weight bench. He lives up here alone, \"sifting through the sea of light\" and listening for the artifacts' whispers.\n\nQuiet. Hard work. Honestly, I think he prefers it this way."
         }
     }
 ]
